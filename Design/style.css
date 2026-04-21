@@ -1,0 +1,1640 @@
+@import url('https://fonts.cdnfonts.com/css/great-vibes');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #fff;
+  background: #000;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ==================================== Starting Page =================================== */
+.start_page {
+  height: 100vh;
+  background: linear-gradient(#000000ad, #000000ad), url('media/MainBG.jpg') center/cover no-repeat fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.start_content {
+  position: relative;
+  z-index: 2;
+}
+
+.start_content h1 {
+  font-size: 5.2rem;
+  font-weight: 900;
+  color: #ffd700;
+  margin-bottom: 1rem;
+  text-shadow: 0 0 30px #000000;
+}
+
+.start_content p {
+  font-size: 2.1rem;
+  color: #e0e0e0;
+  margin-bottom: 2.5rem;
+  text-shadow: 0 0 20px #000000;
+}
+
+.getin_btn {
+  padding: 1.1rem 3.8rem;
+  font-size: 1.55rem;
+  background: linear-gradient(90deg, #ff4500, #ff8c00);
+  color: #ffffff;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 25px #ff450066;
+}
+
+.getin_btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 35px #ff450099;
+}
+
+/* ===================================== NAVBAR ====================================== */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background: #000000d4;
+  border-bottom: 3px solid #ffffff7b;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  z-index: 1000;
+}
+
+.nav_left,
+.nav_right {
+  display: flex;
+  flex: 1;
+}
+
+.nav_left {
+  justify-content: flex-start;
+}
+
+.nav_right {
+  justify-content: flex-end;
+}
+
+.nav_center {
+  flex: 2;
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.nav_btn {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 1.1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nav_btn i {
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: #808080;
+}
+
+.nav_menu {
+  max-height: 0;
+  flex-direction: column;
+  position: absolute;
+  top: 100%;
+  right: 3%;
+  opacity: 0;
+  background: transparent;
+  border: 3px solid #ff4500;
+  border-top-left-radius: 25px;
+  border-bottom-right-radius: 25px;
+  width: 180px;
+  overflow: hidden;
+  margin-top: 8px;
+  padding: 0;
+  transform: translateY(-10px);
+  transition: all 0.5s cubic-bezier(0.4,0,0.2,1);
+}
+
+.nav_menu.show {
+  opacity: 1;
+  max-height: 400px;
+  display: flex;
+  padding: 15px 0;
+  transform: translateY(0);
+}
+
+.nav_menu a {
+  border-bottom: 1px solid #777;
+  border-top-right-radius: 28px;
+  border-bottom-right-radius: 28px;
+  color: #ffffff;
+  padding: 1rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  transition: all 0.2s;
+}
+
+.nav_menu a:hover {
+  border: none;
+  background: #ff4500;
+  color: #000;
+  transform: translate(-5px,9px);
+}
+
+/* ====================================== Home Page ===================================== */
+
+.home_page {
+  opacity: 0;
+  animation: pageFadeIn 0.7s forwards ease;
+}
+
+@keyframes pageFadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.home_container {
+  padding: 120px 5% 80px;
+  min-height: 100vh;
+}
+
+.home_content {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.home_top {
+  display: flex;
+  gap: 4rem;
+  margin-bottom: 4rem;
+  align-items: center;
+}
+
+.home_left {
+  flex: 1;
+}
+
+.home_left h1 {
+  font-size: 4.5rem;
+  margin-bottom: 1rem;
+}
+
+.home_left h2 {
+  font-size: 3rem;
+  color: #ccc;
+}
+
+.home_right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.home-swiper {
+  width: 100%;
+  max-width: 500px;
+  aspect-ratio: 1 / 1;
+  border-radius: 16px;
+  overflow: hidden;
+
+}
+
+.home-swiper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.info_box {
+  width: 100%;
+  background: #ffffff0d;
+  border: 1px solid #ffffff26;
+  padding: 2.5rem;
+  border-radius: 12px;
+  line-height: 1.7;
+}
+
+.info_box p {
+  margin-bottom: 1.5rem;
+  color: #ddd;
+  font-size: 1.1rem;
+}
+
+.home_video {
+  width: 100%;
+  position: relative;
+}
+
+.home_video video {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.home_hr {
+  border: none;
+  border-top: 5px solid #ffffff26;
+  margin: 4rem 5%;
+}
+
+/* ========================= CONTACT SECTION ========================= */
+.contact {
+  text-align: center;
+  padding: 4rem 5%;
+}
+
+.contact h2 {
+  font-size: 3rem;
+  margin-bottom: 3rem;
+}
+
+.contact_info {
+  display: flex;
+  justify-content: center;
+  gap: 6rem;
+  margin-bottom: 4rem;
+}
+
+.contact_item i {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #ff4500;
+}
+
+.contact_item h3 {
+  font-size: 1.5rem;
+  margin: 0.8rem 0;
+}
+
+.contact_item p {
+  font-size: 1.3rem;
+  color: #ccc;
+}
+
+.contact_form {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.form_row {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.form_row input,
+textarea {
+  flex: 1;
+  padding: 1rem;
+  font-size: 1.1rem;
+  background: #ffffff14;
+  border: 1px solid #ffffff33;
+  color: #ffffff;
+  border-radius: 8px;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  min-height: 150px;
+  margin-bottom: 2rem;
+}
+
+.send_btn {
+  padding: 1rem 3rem;
+  font-size: 1.3rem;
+  background: #ff4500;
+  color: #f5f5f5;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.send_btn:hover {
+  background: #ffa500;
+  transform: scale(1.05);
+}
+
+/* ==================================== SERVICE PAGE =================================== */
+
+.service_page {
+  opacity: 0;
+  animation: pageFadeIn 0.7s forwards ease;
+}
+
+.service_page .service_headline {
+  height: 70vh;
+  background: linear-gradient(#0000002a, #000000d9), url('media/serviceBG.webp') center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  margin-top: 60px;
+}
+
+.service_page h1 {
+  font-size: 5.5rem;
+  color: #ff4500;
+  text-shadow: 0 0 40px #ff4500;
+}
+
+.service_page h2 {
+  font-size: 3rem;
+  letter-spacing: 4px;
+}
+
+.services_gridcontainer {
+  margin-top: 10px;
+}
+
+.service_cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 4rem 5%;
+}
+
+.service_card {
+  background: #ffffff0f;
+  border: 1px solid #ff45004d;
+  border-radius: 16px;
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  transition: all 0.4s;
+}
+
+.service_card:hover {
+  transform: translateY(-12px);
+  border-color: #ff4500;
+  box-shadow: 0 0 40px #ff450080;
+}
+
+.service_card i {
+  color: #ff4500;
+  margin-bottom: 1.5rem;
+}
+
+.process_section {
+  padding: 5rem 5%;
+  text-align: center;
+}
+
+.process_section h2 {
+  margin-bottom: 4rem;
+}
+
+.process_contents {
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  max-width: 1200px;
+}
+
+.p_content {
+  position: relative;
+  overflow: hidden;
+  background: #ffffff0f;
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  max-width: 260px;
+  text-align: center;
+  border-left: 6px solid #ff4500;
+  transition: all 0.4s ease;
+}
+
+.p_content:hover {
+  transform: translateY(-12px);
+  box-shadow: 0px 15px 35px #ff450040;
+}
+
+.p_content span {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #ff4500;
+  display: block;
+  margin-bottom: 1rem;
+  opacity: 1;
+}
+
+/* ====================================== W-MOTOR PAGE ====================================== */
+
+.wmotor_page {
+  background: #000;
+  color: #fff;
+  opacity: 0;
+  animation: pageFadeIn 1s forwards ease;
+}
+
+.wmotor_page main {
+  margin-top: 58px;
+}
+
+.w_logo {
+  max-height: 98px;
+  width: auto;
+  position: absolute;
+  top: -28px;
+  transform: translateX(-50%);
+  z-index: 1000;
+}
+
+.mySwiper {
+  height: 90vh;
+}
+
+.mySwiper .swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.double_hr {
+  align-items: center;
+  justify-content: center;
+  max-width: 90%;
+  margin: 4rem auto 2rem;
+  padding: 0 5%;
+}
+
+.hr_left,
+.hr_right {
+  flex: 1;
+  height: 10px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(to right, transparent, #aaa, transparent);
+}
+
+.hr_text {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #e0e0e0;
+  white-space: nowrap;
+  padding: 0 5rem;
+  margin: 2rem 0;
+  text-align: center;
+}
+
+.wfeatures {
+  padding: 4rem 5%;
+  background: #0a0a0a;
+  text-align: center;
+}
+
+.wfeatures h2 {
+  font-size: 2.8rem;
+  margin-bottom: 3.5rem;
+  color: #aaa;
+}
+
+.w_grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 2rem;
+}
+
+.feature_card {
+  background: #000;
+  border: 1px solid #fff;
+  border-radius: 16px;
+  padding: 2.5rem 1.5rem;
+  transition: all 0.4s;
+}
+
+.feature_card:hover {
+  transform: translateY(-10px);
+  border-color: #0a0a0a;
+  box-shadow: 0 0 30px #ccc;
+}
+
+.feature_card i {
+  font-size: 3rem;
+  color: #ddd;
+  margin-bottom: 1.2rem;
+}
+
+.feature_card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.8rem;
+}
+
+.cards_section {
+  padding: 0 5% 5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 2.5rem;
+}
+
+.card {
+  background: #ffffff08;
+  border: 1px solid #444;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-12px);
+  border-color: #ffffff;
+  box-shadow: 0 0 40px #ccc;
+}
+
+.card-swiper {
+  height: 240px;
+}
+
+.card-swiper .swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card h3 {
+  font-size: 1.8rem;
+  margin: 1.5rem 1.5rem 0.8rem;
+  color: #e0e0e0;
+}
+
+.card_letter {
+  font-size: 1.05rem;
+  color: #777;
+  margin: 0 1.5rem 1.5rem;
+}
+
+.stats {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin: 0 1.5rem 2rem;
+  font-size: 1.05rem;
+  color: #ddd;
+}
+
+.order_btn {
+  display: block;
+  width: 90%;
+  margin: 0 auto 2rem;
+  padding: 1rem;
+  background: #ddd;
+  color: #0a0a0a;
+  text-align: center;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.order_btn:hover {
+  background: #aaa;
+  transform: scale(1.03);
+}
+
+.single_hr {
+  width: 90%;
+  margin: 4rem auto;
+  border: none;
+  height: 10px;
+  background: #444;
+}
+
+.wfooter {
+  text-align: center;
+  padding: 3rem 0 2rem;
+  background: #0a0a0a;
+}
+
+.wfooter_text h3 {
+  font-size: 1.6rem;
+  color: #777;
+  margin-bottom: 1.5rem;
+  letter-spacing: 2px;
+}
+
+.wmotor_social {
+  display: flex;
+  justify-content: center;
+  gap: 1.8rem;
+  margin-bottom: 2rem;
+}
+
+.wmotor_social a {
+  color: #aaa;
+  font-size: 1.9rem;
+  transition: all 0.3s;
+}
+
+.wmotor_social a:hover {
+  color: #ffffff;
+  transform: translateY(-4px);
+}
+
+.wfooter_btext {
+  font-size: 1rem;
+  color: #777;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* ==================================== LAMBORGHINI PAGE ==================================== */
+
+.lambo_page {
+  background: #000;
+  color: #fff;
+  opacity: 0;
+  animation: pageFadeIn 1s forwards ease;
+}
+
+.lambo_logo {
+  max-height: 110px;
+  width: auto;
+  position: absolute;
+  top: -50px;
+  transform: translateX(-50%);
+  z-index: 1000;
+}
+
+.lambo_logo img {
+  width: 100%;
+  height: 100%;
+}
+
+.intro_video {
+  margin-top: -50px;
+  position: relative;
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+}
+
+.lambo_intro video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.intro_text {
+  position: absolute;
+  left: 0;
+  top: 20%;
+  transform: translateY(-50%);
+  z-index: 2;
+  text-align: left;
+}
+
+.intro_text h1 {
+  font-size: 4rem;
+  font-weight: 900;
+  color: #d4af37;
+}
+
+.intro_text h2 {
+  font-size: 2rem;
+  color: #fff;
+  margin-top: 0.5rem;
+}
+
+.product_title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.product_lefthr,
+.product_righthr {
+  flex: 1;
+  height: 1rem;
+  border: none;
+  position: relative;
+}
+
+.product_lefthr {
+  background: #ff0000;
+}
+
+.product_righthr {
+  background: #008000;
+}
+
+.product_title h2 {
+  text-align: center;
+  width: 30%;
+  font-size: 1em;
+  color: #d4af37;
+  background: #ffffff;
+  margin: 0;
+}
+
+.lambo_container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+  padding: 4rem 5%;
+}
+
+.lambo_card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #111;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 2px solid #d4af37;
+  transition: all 0.5s ease;
+}
+
+.lambo_card:hover {
+  transform: translateY(-15px) scale(1.03);
+  box-shadow: 0 20px 50px #d4af3759;
+  border-color: #f5e8b3;
+}
+
+.lambo_card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.lambo_card:hover img {
+  transform: scale(1.1);
+}
+
+.lambo_card h3 {
+  font-size: 1.85rem;
+  color: #d4af37;
+  margin: 1.4rem 1.4rem 0.8rem;
+}
+
+.product_text {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  padding: 0 1.4rem 1.4rem;
+  justify-content: center;
+}
+
+.product_text span {
+  background: #d4af371a;
+  color: #d4af37;
+  padding: 6px 14px;
+  border-radius: 30px;
+  font-size: 0.98rem;
+  white-space: nowrap;
+  border: 1px solid #d4af374d;
+}
+
+.lambo_order {
+  display: block;
+  width: 100%;
+  margin-top: auto;
+  padding: 1rem;
+  background: linear-gradient(45deg, #d4af37, #f5e8b3);
+  color: #000;
+  text-align: center;
+  font-weight: 700;
+  border: none;
+  border-radius: 0 0 18px 18px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.lambo_order:hover {
+  background: linear-gradient(45deg, #f5e8b3, #d4af37);
+  transform: translateY(-2px);
+}
+
+.lambo_footer {
+  background: #000000;
+  padding: 4.5rem 0 3rem;
+  text-align: center;
+  border-top: 1px solid #d4af3741;
+}
+
+.lfooter_text h3 {
+  font-size: 1.65rem;
+  color: #d4af37;
+  margin-bottom: 2rem;
+  letter-spacing: 2px;
+}
+
+.lambo_social {
+  display: flex;
+  justify-content: center;
+  gap: 2.2rem;
+  margin-bottom: 2.8rem;
+}
+
+.lambo_social a {
+  color: #aaa;
+  font-size: 2.2rem;
+  transition: all 0.4s ease;
+}
+
+.lambo_social a:hover {
+  color: #d4af37;
+  transform: translateY(-6px) scale(1.15);
+}
+
+.lfooter_btext {
+  font-size: 1.05rem;
+  color: #777;
+  max-width: 720px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* ================================== BUGATTI PAGE ============================== */
+
+.bugatti_page {
+  background: #000;
+  color: #fff;
+  opacity: 0;
+  animation: pageFadeIn 1s forwards ease;
+}
+
+.bugatti_logo {
+  max-height: 100px;
+  width: auto;
+  position: absolute;
+  top: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+}
+
+.bugatti_page main {
+  margin-top: 20px;
+}
+
+.first_section {
+  position: relative;
+  height: 170vh;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.ad_video video {
+  width: 100%;
+  height: 50%;
+  object-fit: cover;
+}
+
+.ad_text {
+  text-align: center;
+  width: 100%;
+  height: 50%;
+  font-family: 'Great Vibes', sans-serif;
+  font-size: 6rem;
+  font-weight: bolder;
+  color: #fff;
+  padding: 5rem 0 0 0;
+  text-shadow: 0 7px 7px #1ad4f9bf;
+  border-top: 3px solid #1ad3f9;
+  border-top-left-radius: 40%;
+}
+
+.bcar_title {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin: 4rem 5% 3rem;
+}
+
+.bcar_title h2 {
+  font-size: 3rem;
+  color: #ccc;
+  white-space: nowrap;
+}
+
+.title_hr {
+  flex: 1;
+  height: 3px;
+  background: linear-gradient(to right, #fff, #aaa);
+  border: none;
+}
+
+.bugatti_grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  padding: 0 5%;
+  margin-bottom: 20px;
+}
+
+.bugatti_card {
+  position: relative;
+  background: #111;
+  border: 1px solid #1ad3f9;
+  border-radius: 18px;
+  overflow: hidden;
+  height: 500px;
+  cursor: pointer;
+}
+
+.bugatti_card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.bugatti_card:hover img {
+  transform: scale(1.1);
+}
+
+.card_title {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 1.2rem 0 0.4rem;
+  text-align: center;
+}
+
+.card_title p {
+  font-size: 1rem;
+  color: #1a21f9;
+}
+
+.card_title h3 {
+  font-size: 3rem;
+  font-family: 'Great Vibes', sans-serif;
+  color: #000;
+  margin: 0 1.5rem 0.8rem;
+  text-align: center;
+}
+
+.card_info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(to bottom, transparent, #444);
+  padding: 1.5rem 1.3rem 1.8rem;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.4s ease;
+}
+
+.bugatti_card:hover .card_info {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.info_text {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  justify-content: center;
+  margin-bottom: 1.2rem;
+}
+
+.info_text span {
+  background: transparent;
+  color: #1ad3f9;
+  padding: 0.4rem 1rem;
+  border: none;
+  font-size: 1rem;
+}
+
+.bugatti_order {
+  display: block;
+  width: 100%;
+  margin-top: auto;
+  padding: 1rem;
+  background: #fff;
+  color: #1ad3f9;
+  text-align: center;
+  font-weight: 700;
+  border: none;
+  border-radius: 18px;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.bugatti_order:hover {
+  background: #aaa;
+  color: #1a21f9;
+  transform: translateY(-2px);
+}
+
+.bugatti_hr {
+  width: 100%;
+  height: 2px;
+}
+
+.bugatti_footer {
+  background: #000;
+  padding: 3rem 0 3rem;
+  text-align: center;
+}
+
+.bfooter_text h3 {
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+  color: #1ad3f9;
+  margin-bottom: 2rem;
+}
+
+.bugatti_social {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.bugatti_social a {
+  color: #aaa;
+  font-size: 2rem;
+  transition: all 0.2s ease;
+}
+
+.bugatti_social a:hover {
+  color: #1ad3f9;
+  transform: translateY(-5px);
+}
+
+.bfooter_btext {
+  font-size: 1rem;
+  color: #777;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/*======================================== FERRARI PAGE =============================================*/
+
+.ferrari_page {
+  background: #000;
+  color: #fff;
+  opacity: 0;
+  animation: pageFadeIn 1s forwards ease;
+}
+
+.ferrari_logo {
+  max-height: 105px;
+  width: auto;
+  position: absolute;
+  top: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+}
+
+.video_section {
+  padding: 4rem 0;
+}
+
+.videoSwiper {
+  height: 90vh;
+}
+
+.videoSwiper .swiper-slide video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.videoSwiper .swiper-pagination-bullet {
+  width: 16px;
+  height: 16px;
+  background: #ccc;
+}
+
+.videoSwiper .swiper-pagination-bullet-active {
+  background: #ff0000;
+  width: 20px;
+  height: 20px;
+}
+
+.videoSwiper .swiper-button-next,
+.videoSwiper .swiper-button-prev {
+  color: #ff0000;
+  width: 50px;
+  height: 50px;
+}
+
+.videoSwiper .swiper-button-next:hover,
+.videoSwiper .swiper-button-prev:hover {
+  color: #fff;
+}
+
+.ferrari_header {
+  position: relative;
+  margin: 0 0 1rem;
+}
+
+.f_header_hr {
+  width: 100%;
+  height: 9px;
+  background: linear-gradient(to right, transparent, #ff0000, transparent);
+  border: none;
+}
+
+.logo_toggle {
+  position: absolute;
+  top: -35px;
+  left: 50%;
+  transform: translateX(-50%);
+  cursor: pointer;
+  z-index: 10;
+}
+
+.logo_toggle img {
+  height: 70px;
+  transition: 0.4s;
+}
+
+.logo_toggle:hover img {
+  transform: scale(1.1);
+}
+
+.ferrari_grid {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  padding: 0 2%;
+  transition: all 0.9s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ferrari_grid.show {
+  max-height: 3000px;
+  opacity: 1;
+  display: grid;
+  padding: 3rem 2% 4rem;
+}
+
+.ferrari_card {
+  opacity: 0;
+  transform: translateY(40px);
+  perspective: 1200px;
+  height: 420px;
+  border-radius: 20px;
+  transition: all 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+  transition-delay: var(--delay);
+}
+
+.ferrari_grid.show .ferrari_card {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.card_interface {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: all 0.9s;
+  transform-style: preserve-3d;
+  border-radius: 20px;
+}
+
+.ferrari_card.flipped .card_interface {
+  transform: rotateY(180deg);
+  box-shadow: 0 0 40px #ff0000;
+  border: 3px solid #ffffff;
+}
+
+.card_frontside,
+.card_backside {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.card_frontside img {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card_backside {
+  transform: rotateY(180deg);
+  background: #ff0000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 0;
+}
+
+.card_backside img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.back_content {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #fff;
+  padding: 1rem 0;
+}
+
+.back_content h3 {
+  font-size: 2rem;
+  width: 100%;
+  text-align: center;
+  align-items: start;
+  justify-content: start;
+  margin-bottom: 2rem;
+
+}
+
+.back_content span {
+  width: 300px;
+  height: 50px;
+  text-align: center;
+  background: transparent;
+  border: 2px solid #fff;
+  border-radius: 14px;
+  display: block;
+  margin: 2.5rem 0;
+  padding: 1rem 0;
+  font-size: 1.1rem;
+}
+
+.back_content a {
+  color: #ff0000;
+  text-decoration: none;
+  background: linear-gradient(45deg, #fff, #aaa);
+  padding: 1rem 6.7rem;
+  border: 2px solid #000000;
+  border-bottom-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.back_content a:hover {
+  background: linear-gradient(45deg, #aaa, #fff);
+}
+
+.highlight {
+  width: 100%;
+  text-align: center;
+  padding: 3rem 0 1rem;
+  background: #0a0a0a;
+}
+
+.headerlight {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 32rem;           
+  font-weight: 900;
+  letter-spacing: -8px;
+  color: #444;
+  width: 100%;
+  display: block;
+  margin: 0;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.ferrari_hr {
+  height: 9px;
+  background: #ff000024;
+  border: none;
+}
+
+.ferrari_footer {
+  background: #000;
+  padding: 3rem 0 3rem;
+  text-align: center;
+}
+
+.ferrari_footer h3 {
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  color: #ff0000;
+  margin-bottom: 2rem;
+}
+
+.ferrari_social {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.ferrari_social a {
+  color: #aaa;
+  font-size: 2rem;
+  transition: all 0.2s ease;
+}
+
+.ferrari_social a:hover {
+  color: #ff0000;
+  transform: translateY(-10px);
+}
+
+.f_footer_text {
+  font-size: 1rem;
+  color: #777;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+
+/* ==================== RESPONSIVE ==================== */
+
+@media (max-width: 760px) {
+
+  .navbar {
+    padding: 1rem 4%;
+  }
+
+  .nav_center {
+    font-size: 1.5rem;
+  }
+
+  .nav_right {
+    justify-content: flex-end;
+    gap: 1.2rem;
+  }
+
+  .nav_menu {
+    background: #444;
+  }
+
+  .home_container {
+    padding: 100px 4% 60px;
+  }
+
+  .home_top {
+    flex-direction: column;
+  }
+
+  .home_left h1 {
+    font-size: 2.8rem;
+  }
+
+  .home_left h2 {
+    font-size: 2rem;
+  }
+
+  .home_right {
+    width: 100%;
+  }
+
+  .home-swiper {
+    max-width: 100%;
+    aspect-ratio: 4/3;
+    min-height: 280px;
+  }
+
+  .contact h2 {
+    font-size: 2.5rem;
+  }
+
+  .contact_form {
+    max-width: 100%;
+  }
+
+  .contact_info {
+    flex-direction: column;
+  }
+
+  .send_btn {
+    width: 100%;
+    padding: 1rem;
+  }
+
+  .form_row {
+    flex-direction:
+      column;
+    gap: 1.5rem;
+  }
+
+  .service_page .service_headline {
+    height: 40vh;
+  }
+
+  .process_contents {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .service_page h1 {
+    font-size: 3rem;
+  }
+
+  .service_page h2 {
+    font-size: 1.5rem;
+  }
+
+  .mySwiper {
+    height: 20vh;
+  }
+
+  .hr_text {
+    font-size: 1rem;
+    font-weight: 400;
+    padding: 0 3rem;
+  }
+
+  .lambo_card {
+    cursor: pointer;
+  }
+
+  .product_card p {
+    display: none;
+  }
+
+  .product_card:hover p,
+  .product_card:active p {
+    display: block;
+  }
+
+  .product_text {
+    display: none;
+  }
+
+  .lambo_page main {
+    margin-top: 50px;
+  }
+
+  .intro_video {
+    margin-top: 20px;
+  }
+
+  .intro_text h1 {
+    font-size: 1rem;
+    font-weight: 300;
+  }
+
+  .intro_text h2 {
+    font-size: 0.5rem;
+    font-weight: 100;
+  }
+
+  .lambo_card:active .product_text,
+  .lambo_card:focus .product_text {
+    display: flex;
+  }
+
+  .product_title {
+    margin-bottom: 1rem;
+  }
+
+  .first_section {
+    height: auto;
+  }
+
+  .ad_text {
+    font-size: 2.5rem;
+    padding: 2rem 1rem;
+    height: auto;
+  }
+
+  .bcar_title h2 {
+    font-size: 2rem;
+  }
+
+  .title_hr {
+    display: none;
+  }
+
+  .bugatti_card {
+    cursor: pointer;
+  }
+
+  .card_info {
+    opacity: 1;
+    transform: translateY(-10px);
+    background: none;
+  }
+
+  .videoSwiper {
+    height: 40vh;
+  }
+
+  .highlight {
+    padding: 5px 0 3px;
+  }
+
+  .headerlight {
+    font-size: 10rem;
+    font-weight: 500;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .navbar {
+    padding: 0.9rem 3%;
+  }
+
+  .nav_center {
+    font-size: 1.3rem;
+    flex: 1.8;
+  }
+
+  .nav_left {
+    flex: 1;
+    justify-content: flex-start;
+  }
+
+  .nav_right {
+    flex: 1;
+    justify-content: flex-end;
+  }
+
+  .nav_btn {
+    font-size: 1rem;
+    padding: 0.4rem 0.8rem;
+  }
+
+  .nav_menu {
+    right: 3%;
+    width: 190px;
+  }
+
+  .start_content h1 {
+    font-size: 2.5rem;
+  }
+
+  .start_content p {
+    font-size: 1.3rem;
+  }
+
+  .home_top {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .home_left h1 {
+    font-size: 2.2rem;
+  }
+
+  .home_left h2 {
+    font-size: 1.6rem;
+  }
+
+  .nav_menu {
+    width: 220px;
+    right: 4%;
+  }
+
+  .contact_info {
+    flex-direction: column;
+  }
+
+  .process_contents {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .intro_text h1 {
+    font-size: 1rem;
+  }
+
+  .intro_text h2 {
+    font-size: 0.5rem;
+  }
+
+}
